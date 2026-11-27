@@ -1,0 +1,25 @@
+{
+  "name": "load-balancer-open-source",
+  "version": "1.0.0",
+  "description": "Lightweight HTTP load balancer with health checks and pluggable strategies",
+  "main": "src/index.js",
+  "bin": {
+    "node-lb": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["load-balancer", "proxy", "http", "cli"],
+  "author": "Dev",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
